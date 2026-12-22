@@ -42,4 +42,11 @@ commit.
 Different from the three above: not part of an operating model, just what one surface took
 to harden and why each part is there.
 
+### Operations
+
+- [monitoring-as-code](https://github.com/fightingforsidewalk/monitoring-as-code):
+  monitors, dashboards and log pipelines for Axiom and Datadog, and Cloudflare Logpush jobs,
+  kept as code in JSON and applied by a plan-then-apply script that never deletes. Tested
+  against simulated APIs; each project drills its own alerts before trusting them.
+
 [fightingforsidewalk.com](https://fightingforsidewalk.com)
