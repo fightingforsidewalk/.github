@@ -48,5 +48,9 @@ to harden and why each part is there.
   monitors, dashboards and log pipelines for Axiom and Datadog, and Cloudflare Logpush jobs,
   kept as code in JSON and applied by a plan-then-apply script that never deletes. Tested
   against simulated APIs; each project drills its own alerts before trusting them.
+- [domain-watch](https://github.com/fightingforsidewalk/domain-watch): a daily outside-in
+  check of the domains you own (registrar, nameservers, transfer lock, expiry, DNSSEC, mail
+  records and new certificates), from public data only, alerting only when something changes
+  or fails. Runs on GitHub Actions with no secret beyond the run's own token.
 
 [fightingforsidewalk.com](https://fightingforsidewalk.com)
